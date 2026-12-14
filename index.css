@@ -50,7 +50,7 @@ h1 { font-size: 4.4rem; }
 h2 { font-size: 2.6rem; margin-bottom: 1rem; }
 h3 { font-size: 1.8rem; margin: 2rem 0 0.8rem; }
 
-p { margin-bottom: 1.2rem; }
+p { margin-bottom: 2rem; }
 
 a {
     color: var(--white);
@@ -94,7 +94,7 @@ li::marker { color: var(--orange); }
 /* ----- Blocks ----- */
 
 .block {
-    padding: 3rem 1.5rem;
+    padding: 1.8rem 1.5rem 3rem; /* top | left & right | bottom */
     border-top: 1px solid var(--orange);
 }
 
