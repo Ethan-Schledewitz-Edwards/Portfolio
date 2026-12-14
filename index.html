@@ -31,9 +31,7 @@
 
     <section class="block">
       <h2>Summary</h2>
-      <p>Hey, my name is Ethan, and I am a game programmer who focuses on gameplay programming. I also love to experiment with systems programming.</p>
-      <p>I started developing games 7 years ago using Unity, and I also have experience using Unreal. I have made a variety of games and tech demos using these tools. I have also finished 5 game jams to date.</p>
-      <p>I have a passion for game development, and I am always excited to learn new skills and techniques. I am always working on games, and I will continue to develop my skills so I can create more fun and engaging games.</p>
+      <p>I'm a game programmer focused on gameplay, with a strong interest in systems programming. I've been making games for 7 years, mainly in Unity and also in Unreal, and have finished 5 game jams.</p>
     </section>
 
     <!--
@@ -44,20 +42,63 @@
 
     <article class="block project">
       <div class="project__text">
+        <h2>Shadows Beneath the Dust</h2>
+        <p class="project__roles">Gameplay Programmer, Systems Programmer, Project Manager</p>
+        <p>Shadows Beneath the Dust is a networked multiplayer first-person horror roguelike developed in Unity for PC. Players mine coal in procedurally haunted mines to meet an endlessly escalating profit quota. I implemented gameplay systems in C# and developed custom shaders using ShaderLab.</p>
+        <p><a href="https://foxtp.itch.io/shadows-beneath-the-dust" target="_blank" rel="noopener">Play on itch.io</a></p>
+        <h3>Highlights:</h3>
+        <ul class="project__highlights">
+          <li>Designed and implemented a network-synchronized quota system that coordinated multiple gameplay systems and controlled the core gameplay loop across all clients.</li>
+          <li>Developed a dynamic day–night cycle that controlled real-time lighting conditions and drove a custom procedural skybox shader.</li>
+          <li>Implemented kinematic train movement with simulated physics over the network, integrated with the quota system to handle scheduled arrivals and departures.</li>
+          <li>Served as Project Manager, organizing the team using Agile development practices, sprint planning, rapid iteration, and playtesting-driven refinement.</li>
+        </ul>
+      </div>
+      <div class="project__side">
+        <p class="project__date">September 2024 - July 2025</p>
+        <img class="media" src="./images/shadows.jpg" alt="Shadows Beneath the Dust gameplay: sunset over the western town" />
+        <a class="media video" href="https://www.youtube.com/watch?v=VSEwkrIq0D8" data-video="VSEwkrIq0D8" data-title="Shadows Beneath the Dust video" target="_blank" rel="noopener">
+          <img src="https://i.ytimg.com/vi/VSEwkrIq0D8/hqdefault.jpg" alt="Play the Shadows Beneath the Dust video" />
+        </a>
+      </div>
+    </article>
+
+    <article class="block project">
+      <div class="project__text">
+        <h2>Project Nodd</h2>
+        <p class="project__roles">Lead Programmer, Gameplay Programmer, Systems Programmer</p>
+        <p>A top-down sci-fi strategy game set on an alien planet. Gather resources, bring them to life and command them like Pikmin, building infrastructure and weapons to take out the native inhabitants.</p>
+        <p><a href="https://foxtp.itch.io/project-nodd" target="_blank" rel="noopener">Play on itch.io</a></p>
+        <h3>Highlights:</h3>
+        <ul class="project__highlights">
+          <li>Developing GOAP (Goal-Oriented Action Planning) AI for enemy army management.</li>
+          <li>Built the building system.</li>
+          <li>Handled shader work.</li>
+          <li>Lead Programmer, taking charge of almost every part of the project.</li>
+        </ul>
+      </div>
+      <div class="project__side">
+        <p class="project__date">In development</p>
+        <img class="media" src="./images/project-nodd.jpg" alt="Project Nodd gameplay: an astronaut among resources on a pink alien planet" />
+      </div>
+    </article>
+
+    <article class="block project">
+      <div class="project__text">
         <h2>Chime</h2>
         <p class="project__roles">Gameplay Programmer, Systems Programmer, Lead Programmer</p>
         <p>A 3D movement platformer made in Unreal Engine 5 using C++ and Blueprint. The player controls a clockwork bird that can manipulate gears to solve environmental puzzles.</p>
+        <p><a href="https://foxtp.itch.io/chime" target="_blank" rel="noopener">Play on itch.io</a></p>
         <h3>Highlights:</h3>
         <ul class="project__highlights">
           <li>Designed and implemented a responsive 3D platformer character controller using C++ with Blueprint integration, focusing on movement feel, jump tuning, and player feedback.</li>
           <li>Developed a fully custom third-person camera system in Unreal C++, handling dynamic collision avoidance, occlusion, and smooth transitions in complex 3D environments.</li>
-          <li>Implemented menus and contextual UI prompts using Blueprints, emphasizing clarity, accessibility, and seamless gameplay integration.</li>
           <li>Led programming sprints as Lead Programmer, collaborating cross-discipline with designers and artists to integrate gameplay systems efficiently and meet production milestones.</li>
         </ul>
       </div>
       <div class="project__side">
         <p class="project__date">September 2025 - April 2026</p>
-        <div class="media media--placeholder">Chime screenshot coming soon</div>
+        <img class="media" src="./images/chime.jpg" alt="Chime gameplay: a clockwork bird flying inside a clock tower" />
       </div>
     </article>
 
@@ -71,7 +112,6 @@
           <li>Chunks have both their generation and meshing steps offloaded to multiple worker threads to increase performance.</li>
           <li>Constructed chunks using custom 3D Wang tiles, with support for alternate tile types; implemented a performance-focused tiling algorithm utilizing bit masking for fast tile compatibility checks.</li>
           <li>Implemented vertex welding across chunk meshes to reduce vertex count and improve rendering performance.</li>
-          <li>Developed custom Unity editor tools to streamline importing and configuring new tile assets from .fbx files.</li>
         </ul>
       </div>
       <div class="project__side">
@@ -85,47 +125,20 @@
 
     <article class="block project">
       <div class="project__text">
-        <h2>Shadows Beneath the Dust</h2>
-        <p class="project__roles">Gameplay Programmer, Systems Programmer, Project Manager</p>
-        <p>Shadows Beneath the Dust is a networked multiplayer first-person horror roguelike developed in Unity for PC. Players mine coal in procedurally haunted mines to meet an endlessly escalating profit quota. I implemented gameplay systems in C# and developed custom shaders using ShaderLab.</p>
-        <h3>Highlights:</h3>
-        <ul class="project__highlights">
-          <li>Designed and implemented a network-synchronized quota system that coordinated multiple gameplay systems and controlled the core gameplay loop across all clients.</li>
-          <li>Developed a dynamic day–night cycle that controlled real-time lighting conditions and drove a custom procedural skybox shader.</li>
-          <li>Implemented kinematic train movement with simulated physics over the network, integrated with the quota system to handle scheduled arrivals and departures.</li>
-          <li>Programmed the entire UI system, including an interactive flip-book-style catalogue used to purchase items.</li>
-          <li>Implemented all interactive catalogue items, primarily mining and utility tools with unique gameplay behaviours.</li>
-          <li>Designed, implemented, and balanced the mining system, including tool-gated ore interactions and weighted loot tables for resource drops.</li>
-          <li>Served as Project Manager, organizing the team using Agile development practices, sprint planning, rapid iteration, and playtesting-driven refinement.</li>
-        </ul>
-      </div>
-      <div class="project__side">
-        <p class="project__date">September 2024 - July 2025</p>
-        <div class="media media--placeholder">Shadows Beneath the Dust screenshot coming soon</div>
-        <a class="media video" href="https://www.youtube.com/watch?v=VSEwkrIq0D8" data-video="VSEwkrIq0D8" data-title="Shadows Beneath the Dust video" target="_blank" rel="noopener">
-          <img src="https://i.ytimg.com/vi/VSEwkrIq0D8/hqdefault.jpg" alt="Play the Shadows Beneath the Dust video" />
-        </a>
-      </div>
-    </article>
-
-    <article class="block project">
-      <div class="project__text">
         <h2>BEAT 'Em Up</h2>
         <p class="project__roles">Gameplay Programmer, Systems Programmer, Project Manager</p>
         <p>A rhythm-based beat ’em up developed in Unity using C#. Players reclaim their turf by timing attacks precisely to the beat of the music.</p>
+        <p><a href="https://douglas-games.itch.io/beat-em-up" target="_blank" rel="noopener">Play on itch.io</a></p>
         <h3>Highlights:</h3>
         <ul class="project__highlights">
           <li>Designed and implemented player movement and a rhythm-based combat system, where attack speed and impact scale dynamically with the music’s BPM; on-beat attacks execute instantly.</li>
           <li>Developed a music manager system that synchronizes player, enemy, and environmental interactions, including prop animations and movement timed to the beat.</li>
-          <li>Designed and implemented the game’s UI systems, including a 3D “garage” menu that dynamically pans and reframes based on player selection.</li>
           <li>Architected a modular combat framework using attack data packets/events that other systems subscribe to, enabling features such as hit-pause to emphasize impact.</li>
-          <li>Created a quest system and internal tooling to author and iterate on gameplay scenarios rapidly.</li>
-          <li>Served as Project Manager, fostering a collaborative, iteration-focused team culture and guiding development through rapid prototyping and refinement.</li>
         </ul>
       </div>
       <div class="project__side">
         <p class="project__date">January 2024 - July 2024</p>
-        <div class="media media--placeholder">BEAT 'Em Up screenshot coming soon</div>
+        <img class="media" src="./images/beat-em-up.jpg" alt="BEAT 'Em Up gameplay: a street fight with the rhythm timing bar" />
         <a class="media video" href="https://www.youtube.com/watch?v=vSWVg_f2AdA" data-video="vSWVg_f2AdA" data-title="BEAT 'Em Up video" target="_blank" rel="noopener">
           <img src="https://i.ytimg.com/vi/vSWVg_f2AdA/hqdefault.jpg" alt="Play the BEAT 'Em Up video" />
         </a>
@@ -170,25 +183,6 @@
             <li>Visual Studio</li>
             <li>GitHub</li>
             <li>Godot</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Soft-Skills</h3>
-          <ul>
-            <li>Project Management</li>
-            <li>Time Management</li>
-            <li>Communication</li>
-            <li>Organization</li>
-            <li>Teamwork</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Miscellaneous</h3>
-          <ul>
-            <li>Trello</li>
-            <li>Figma/Miro</li>
-            <li>Google workspace</li>
-            <li>Photoshop</li>
           </ul>
         </div>
       </div>
