@@ -1,6 +1,5 @@
 # Portfolio
-
-Game programmer portfolio for Ethan Schledewitz-Edwards.
+Technical Designer Portfolio for Ethan Schledewitz-Edwards.
 
 ## Credit
 
